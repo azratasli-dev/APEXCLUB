@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="tr" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Apex Club fitness, personal training ve pilates antrenman programları.">
+  <title>Apex Club | Programlar</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-logo" aria-label="Apex Club Ana Sayfa">
+        <span class="logo-apex">APEX</span>
+        <span class="logo-club">CLUB</span>
+      </a>
+
+      <div class="header-actions">
+        <button type="button" class="theme-toggle" id="themeToggle" aria-label="Temayı değiştir">☀️</button>
+        <button type="button" class="menu-toggle" id="menuToggle" aria-label="Menüyü aç veya kapat" aria-expanded="false">☰</button>
+      </div>
+
+      <nav class="main-nav" id="mainNav" aria-label="Ana menü">
+        <ul>
+          <li><a href="index.html">Ana Sayfa</a></li>
+          <li><a href="programlar.html" class="active">Programlar</a></li>
+          <li><a href="hakkimizda.html">Hakkımızda</a></li>
+          <li><a href="hesaplayici.html">Hesaplayıcı</a></li>
+          <li><a href="iletisim.html">İletişim</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <h1>Antrenman Programları</h1>
+        <p>Hedefine en uygun programı seç, düzenli takiple sonuç al.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="filter-bar" role="group" aria-label="Program kategorileri">
+          <button type="button" class="filter-btn active" data-filter="all">Tümü</button>
+          <button type="button" class="filter-btn" data-filter="fitness">Fitness</button>
+          <button type="button" class="filter-btn" data-filter="pt">Personal Training</button>
+          <button type="button" class="filter-btn" data-filter="pilates">Pilates</button>
+        </div>
+
+        <div class="grid-3" id="programGrid">
+          <article class="card program-card" data-category="fitness">
+            <span class="badge">Fitness</span>
+            <h3>Hipertrofi &amp; Güç</h3>
+            <p>Kas kütlesini artırmaya ve temel kuvveti geliştirmeye yönelik haftada 4 günlük bölünmüş program.</p>
+            <p class="meta">Süre: 60 dk • Seviye: Orta</p>
+          </article>
+
+          <article class="card program-card" data-category="fitness">
+            <span class="badge">Fitness</span>
+            <h3>Yağ Yakımı &amp; HIIT</h3>
+            <p>Yüksek tempolu kardiyo ve direnç istasyonlarıyla metabolizmayı hızlandıran dinamik antrenman.</p>
+            <p class="meta">Süre: 45 dk • Seviye: Başlangıç / Orta</p>
+          </article>
+
+          <article class="card program-card" data-category="pt">
+            <span class="badge">Personal Training</span>
+            <h3>Birebir Dönüşüm</h3>
+            <p>Vücut analizi, özel beslenme rehberi ve antrenör eşliğinde tamamen kişiselleştirilmiş seanslar.</p>
+            <p class="meta">Süre: 50 dk • Birebir</p>
+          </article>
+
+          <article class="card program-card" data-category="pt">
+            <span class="badge">Personal Training</span>
+            <h3>Postür &amp; Atletik Performans</h3>
+            <p>Duruş bozukluklarını gidermeye, dengeyi ve patlayıcı kuvveti artırmaya odaklı özel çalışma.</p>
+            <p class="meta">Süre: 50 dk • Birebir</p>
+          </article>
+
+          <article class="card program-card" data-category="pilates">
+            <span class="badge">Pilates</span>
+            <h3>Mat Pilates</h3>
+            <p>Nefes kontrolü ve vücut ağırlığıyla core bölgesini güçlendiren, esnekliği artıran grup dersi.</p>
+            <p class="meta">Süre: 50 dk • Tüm Seviyeler</p>
+          </article>
+
+          <article class="card program-card" data-category="pilates">
+            <span class="badge">Pilates</span>
+            <h3>Reformer Pilates</h3>
+            <p>Aletli direnç desteğiyle omurga sağlığını koruyan ve derin kas gruplarını çalıştıran stüdyo dersi.</p>
+            <p class="meta">Süre: 50 dk • Küçük Grup</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h3>APEX CLUB</h3>
+        <p>Güç, denge ve sürdürülebilir sağlık için modern spor kulübü.</p>
+      </div>
+      <div>
+        <h4>Hızlı Menü</h4>
+        <ul>
+          <li><a href="index.html">Ana Sayfa</a></li>
+          <li><a href="programlar.html">Programlar</a></li>
+          <li><a href="hakkimizda.html">Hakkımızda</a></li>
+          <li><a href="hesaplayici.html">Hesaplayıcı</a></li>
+          <li><a href="iletisim.html">İletişim</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>İletişim</h4>
+        <p>İstanbul, Türkiye</p>
+        <p>info@apexclub.com</p>
+        <p>+90 (212) 000 00 00</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Apex Club. Tüm hakları saklıdır.</p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
